@@ -27,6 +27,10 @@ A **Caddy cookbook** — automatic-HTTPS reverse proxying from config and API. Q
 
 Engineers who front services with automatic HTTPS and simple configuration.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
