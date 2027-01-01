@@ -31,6 +31,8 @@ Engineers who front services with automatic HTTPS and simple configuration.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+See also [Reverse proxy and TLS operations](docs/reverse-proxy-and-tls-operations.md) for workflow, configuration, validation, and failure-mode guidance.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
